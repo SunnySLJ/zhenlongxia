@@ -1,0 +1,9 @@
+# Sensitive files
+token.txt
+config.yaml
+pending_tasks.json
+
+# Build and output directories
+output/
+__pycache__/
+*.pyc
